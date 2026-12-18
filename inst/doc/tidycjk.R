@@ -89,6 +89,16 @@ cjk_simplify("漢字")
 to_hiragana("カタカナ")
 cjk_jamo("한")
 
+## ----systems------------------------------------------------------------------
+cjk_romanize("とうきょう", japanese = "hepburn")
+cjk_romanize("종로", korean = "rr")
+
+## ----characters---------------------------------------------------------------
+cjk_han_info("學")[, c("char", "radical_char", "total_strokes", "mandarin",
+                      "korean", "japanese_new")]
+cjk_numerals(12345, "ja")
+cjk_parse_numerals("三千五百")
+
 ## ----blocks-------------------------------------------------------------------
 head(cjk_blocks(), 8)
 nrow(cjk_blocks())

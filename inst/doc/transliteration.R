@@ -61,17 +61,43 @@ cjk_traditionalize(c("软件", "鼠标", "网络"))
 cjk_romanize("中文")
 cjk_romanize("中文", ascii = TRUE)
 
-## ----romanize-scripts---------------------------------------------------------
-cjk_romanize(c("こんにちは", "안녕하세요"))
+## ----romanize-zh--------------------------------------------------------------
+cjk_romanize("中文", tone = "number")
+cjk_romanize("中文", tone = "none")
+cjk_romanize("廣東話", chinese = "jyutping")
+cjk_romanize("单", chinese = "pinyin_names")
+
+## ----romanize-ja-systems------------------------------------------------------
+kana <- c("とうきょう", "しんぶん", "まっちゃ", "コーヒー", "ぢ", "を")
+data.frame(
+  kana,
+  icu = cjk_romanize(kana),
+  hepburn = cjk_romanize(kana, japanese = "hepburn"),
+  kunrei = cjk_romanize(kana, japanese = "kunrei"),
+  nihon = cjk_romanize(kana, japanese = "nihon")
+)
+
+## ----romanize-ko--------------------------------------------------------------
+ko <- c("종로", "신라", "독립문", "같이", "좋고", "북한")
+data.frame(ko, icu = cjk_romanize(ko), rr = cjk_romanize(ko, korean = "rr"))
+
+## ----romanize-ja--------------------------------------------------------------
+cjk_romanize("私は日本語を話します", japanese = "hepburn")
 
 ## ----romanize-polyphone-------------------------------------------------------
 cjk_romanize(c("银行", "音乐"))   # bank, music: yín háng and yīn yuè
 
-## ----romanize-mixed-----------------------------------------------------------
-cjk_romanize("漢字カナ")
+## ----zhuyin-------------------------------------------------------------------
+cjk_zhuyin(c("中文", "我的"))
 
-## ----romanize-ja--------------------------------------------------------------
-cjk_romanize("私は日本語を話します")
+## ----shinjitai----------------------------------------------------------------
+to_shinjitai("舊字體")
+to_kyujitai("旧字体")
+c(japanese = to_shinjitai("廣"), chinese = cjk_simplify("廣"))
+
+## ----to-hangul----------------------------------------------------------------
+to_hangul(c("大韓民國", "勞動", "比率", "不動産"))
+to_hangul("李", initial_law = FALSE)
 
 ## ----width-forms--------------------------------------------------------------
 as.numeric(to_halfwidth("１２３"))

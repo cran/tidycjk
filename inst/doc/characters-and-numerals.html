@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="author" content="Youzhi Yu University of Chicago" />
+
+
+<title>Han characters, numerals and Korean particles</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+</style>
+
+
+
+<style type="text/css">
+code {
+white-space: pre;
+}
+.sourceCode {
+overflow: visible;
+}
+</style>
+<style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+<script>
+// apply pandoc div.sourceCode style to pre.sourceCode instead
+(function() {
+  var sheets = document.styleSheets;
+  for (var i = 0; i < sheets.length; i++) {
+    if (sheets[i].ownerNode.dataset["origin"] !== "pandoc") continue;
+    try { var rules = sheets[i].cssRules; } catch (e) { continue; }
+    var j = 0;
+    while (j < rules.length) {
+      var rule = rules[j];
+      // check if there is a div.sourceCode rule
+      if (rule.type !== rule.STYLE_RULE || rule.selectorText !== "div.sourceCode") {
+        j++;
+        continue;
+      }
+      var style = rule.style.cssText;
+      // check if color or background-color is set
+      if (rule.style.color === '' && rule.style.backgroundColor === '') {
+        j++;
+        continue;
+      }
+      // replace div.sourceCode by a pre.sourceCode rule
+      sheets[i].deleteRule(j);
+      sheets[i].insertRule('pre.sourceCode{' + style + '}', j);
+    }
+  }
+})();
+</script>
+
+
+
+<style type="text/css">
+
+div.csl-bib-body { }
+div.csl-entry {
+clear: both;
+margin-bottom: 0em;
+}
+.hanging div.csl-entry {
+margin-left:2em;
+text-indent:-2em;
+}
+div.csl-left-margin {
+min-width:2em;
+float:left;
+}
+div.csl-right-inline {
+margin-left:2em;
+padding-left:1em;
+}
+div.csl-indent {
+margin-left: 2em;
+}
+</style>
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+#TOC {
+clear: both;
+margin: 0 0 10px 10px;
+padding: 4px;
+width: 400px;
+border: 1px solid #CCCCCC;
+border-radius: 5px;
+background-color: #f6f6f6;
+font-size: 13px;
+line-height: 1.3;
+}
+#TOC .toctitle {
+font-weight: bold;
+font-size: 15px;
+margin-left: 5px;
+}
+#TOC ul {
+padding-left: 40px;
+margin-left: -1.5em;
+margin-top: 5px;
+margin-bottom: 5px;
+}
+#TOC ul ul {
+margin-left: -2em;
+}
+#TOC li {
+line-height: 16px;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+
+code > span.kw { color: #555; font-weight: bold; } 
+code > span.dt { color: #902000; } 
+code > span.dv { color: #40a070; } 
+code > span.bn { color: #d14; } 
+code > span.fl { color: #d14; } 
+code > span.ch { color: #d14; } 
+code > span.st { color: #d14; } 
+code > span.co { color: #888888; font-style: italic; } 
+code > span.ot { color: #007020; } 
+code > span.al { color: #ff0000; font-weight: bold; } 
+code > span.fu { color: #900; font-weight: bold; } 
+code > span.er { color: #a61717; background-color: #e3d2d2; } 
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+<h1 class="title toc-ignore">Han characters, numerals and Korean
+particles</h1>
+<h4 class="author">Youzhi Yu<br><span style="font-weight: 400; font-size: 0.85em;">University of
+Chicago</span></h4>
+
+
+<div id="TOC">
+<ul>
+<li><a href="#the-unicode-han-database-bundled" id="toc-the-unicode-han-database-bundled">The Unicode Han Database,
+bundled</a></li>
+<li><a href="#simplified-or-traditional" id="toc-simplified-or-traditional">Simplified or traditional?</a></li>
+<li><a href="#numerals" id="toc-numerals">Numerals</a></li>
+<li><a href="#korean-particles-and-initials" id="toc-korean-particles-and-initials">Korean: particles and
+initials</a></li>
+<li><a href="#iteration-marks" id="toc-iteration-marks">Iteration
+marks</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+</ul>
+</div>
+
+<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" tabindex="-1"></a><span class="fu">library</span>(tidycjk)</span></code></pre></div>
+<div id="the-unicode-han-database-bundled" class="section level2">
+<h2>The Unicode Han Database, bundled</h2>
+<p>Everything a dictionary records about a Han character, its radical,
+its stroke count, its readings in five languages, its simplified and
+traditional forms and which national lists include it, is in the Unicode
+Han Database, Unihan <span class="citation">(Unicode Consortium
+2026b)</span>. tidycjk bundles the fields that matter from Unihan
+18.0.0, so a lookup needs no network and gives the same answer
+everywhere.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a>info <span class="ot">&lt;-</span> <span class="fu">cjk_han_info</span>(<span class="fu">c</span>(<span class="st">&quot;中&quot;</span>, <span class="st">&quot;學&quot;</span>, <span class="st">&quot;学&quot;</span>, <span class="st">&quot;红&quot;</span>))</span>
+<span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a>info[, <span class="fu">c</span>(<span class="st">&quot;char&quot;</span>, <span class="st">&quot;radical&quot;</span>, <span class="st">&quot;radical_char&quot;</span>, <span class="st">&quot;total_strokes&quot;</span>, <span class="st">&quot;mandarin&quot;</span>,</span>
+<span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a>         <span class="st">&quot;definition&quot;</span>)]</span>
+<span id="cb2-4"><a href="#cb2-4" tabindex="-1"></a><span class="co">#&gt; # A tibble: 4 × 6</span></span>
+<span id="cb2-5"><a href="#cb2-5" tabindex="-1"></a><span class="co">#&gt;   char  radical radical_char total_strokes mandarin definition                  </span></span>
+<span id="cb2-6"><a href="#cb2-6" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt;   &lt;int&gt; &lt;chr&gt;                &lt;int&gt; &lt;chr&gt;    &lt;chr&gt;                       </span></span>
+<span id="cb2-7"><a href="#cb2-7" tabindex="-1"></a><span class="co">#&gt; 1 中          2 丨                       4 zhōng    central; center, middle; in…</span></span>
+<span id="cb2-8"><a href="#cb2-8" tabindex="-1"></a><span class="co">#&gt; 2 學         39 子                      16 xué      learning, knowledge; school </span></span>
+<span id="cb2-9"><a href="#cb2-9" tabindex="-1"></a><span class="co">#&gt; 3 学         39 子                       8 xué      learning, knowledge; school </span></span>
+<span id="cb2-10"><a href="#cb2-10" tabindex="-1"></a><span class="co">#&gt; 4 红        120 纟                       6 hóng     red, vermillion; blush, flu…</span></span></code></pre></div>
+<p>A simplified radical is reported in its simplified form:
+<code>红</code> has radical 120, “silk”, written <code>纟</code> rather
+than <code>糸</code>. The readings and the variant forms sit in their
+own columns:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a>info[, <span class="fu">c</span>(<span class="st">&quot;char&quot;</span>, <span class="st">&quot;cantonese&quot;</span>, <span class="st">&quot;korean&quot;</span>, <span class="st">&quot;japanese_on&quot;</span>, <span class="st">&quot;japanese_kun&quot;</span>)]</span>
+<span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="co">#&gt; # A tibble: 4 × 5</span></span>
+<span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a><span class="co">#&gt;   char  cantonese korean japanese_on           japanese_kun           </span></span>
+<span id="cb3-4"><a href="#cb3-4" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt; &lt;chr&gt;     &lt;chr&gt;  &lt;chr&gt;                 &lt;chr&gt;                  </span></span>
+<span id="cb3-5"><a href="#cb3-5" tabindex="-1"></a><span class="co">#&gt; 1 中    zung1     중     チュウ チュ           なか あたる あてる うち</span></span>
+<span id="cb3-6"><a href="#cb3-6" tabindex="-1"></a><span class="co">#&gt; 2 學    hok6      학     ガク カク コウ キョウ まなぶ                 </span></span>
+<span id="cb3-7"><a href="#cb3-7" tabindex="-1"></a><span class="co">#&gt; 3 学    hok6      학     ガク カク コウ キョウ まなぶ おしえる        </span></span>
+<span id="cb3-8"><a href="#cb3-8" tabindex="-1"></a><span class="co">#&gt; 4 红    hung4     &lt;NA&gt;   &lt;NA&gt;                  &lt;NA&gt;</span></span>
+<span id="cb3-9"><a href="#cb3-9" tabindex="-1"></a>info[, <span class="fu">c</span>(<span class="st">&quot;char&quot;</span>, <span class="st">&quot;simplified&quot;</span>, <span class="st">&quot;traditional&quot;</span>, <span class="st">&quot;japanese_new&quot;</span>)]</span>
+<span id="cb3-10"><a href="#cb3-10" tabindex="-1"></a><span class="co">#&gt; # A tibble: 4 × 4</span></span>
+<span id="cb3-11"><a href="#cb3-11" tabindex="-1"></a><span class="co">#&gt;   char  simplified traditional japanese_new</span></span>
+<span id="cb3-12"><a href="#cb3-12" tabindex="-1"></a><span class="co">#&gt;   &lt;chr&gt; &lt;chr&gt;      &lt;chr&gt;       &lt;chr&gt;       </span></span>
+<span id="cb3-13"><a href="#cb3-13" tabindex="-1"></a><span class="co">#&gt; 1 中    &lt;NA&gt;       &lt;NA&gt;        &lt;NA&gt;        </span></span>
+<span id="cb3-14"><a href="#cb3-14" tabindex="-1"></a><span class="co">#&gt; 2 學    学         &lt;NA&gt;        学          </span></span>
+<span id="cb3-15"><a href="#cb3-15" tabindex="-1"></a><span class="co">#&gt; 3 学    &lt;NA&gt;       學          &lt;NA&gt;        </span></span>
+<span id="cb3-16"><a href="#cb3-16" tabindex="-1"></a><span class="co">#&gt; 4 红    &lt;NA&gt;       紅          &lt;NA&gt;</span></span></code></pre></div>
+<p>The input is one character per element, so the result binds or joins
+back onto the data it came from. The natural partner is
+<code>cjk_char_counts()</code>, which already has one character per
+row:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a>docs <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">text =</span> <span class="fu">c</span>(<span class="st">&quot;学而时习之，不亦说乎&quot;</span>, <span class="st">&quot;學而時習之，不亦說乎&quot;</span>))</span>
+<span id="cb4-2"><a href="#cb4-2" tabindex="-1"></a>counts <span class="ot">&lt;-</span> <span class="fu">cjk_char_counts</span>(docs, text)</span>
+<span id="cb4-3"><a href="#cb4-3" tabindex="-1"></a>han <span class="ot">&lt;-</span> counts[counts<span class="sc">$</span>script <span class="sc">==</span> <span class="st">&quot;han&quot;</span>, ]</span>
+<span id="cb4-4"><a href="#cb4-4" tabindex="-1"></a><span class="fu">cbind</span>(han[, <span class="fu">c</span>(<span class="st">&quot;char&quot;</span>, <span class="st">&quot;n&quot;</span>)],</span>
+<span id="cb4-5"><a href="#cb4-5" tabindex="-1"></a>      <span class="fu">cjk_han_info</span>(han<span class="sc">$</span>char)[, <span class="fu">c</span>(<span class="st">&quot;tgh_level&quot;</span>, <span class="st">&quot;joyo&quot;</span>, <span class="st">&quot;hk_grade&quot;</span>)])</span>
+<span id="cb4-6"><a href="#cb4-6" tabindex="-1"></a><span class="co">#&gt;    char n tgh_level  joyo hk_grade</span></span>
+<span id="cb4-7"><a href="#cb4-7" tabindex="-1"></a><span class="co">#&gt; 1    而 2         1 FALSE        3</span></span>
+<span id="cb4-8"><a href="#cb4-8" tabindex="-1"></a><span class="co">#&gt; 2    之 2         1 FALSE        2</span></span>
+<span id="cb4-9"><a href="#cb4-9" tabindex="-1"></a><span class="co">#&gt; 3    不 2         1  TRUE        1</span></span>
+<span id="cb4-10"><a href="#cb4-10" tabindex="-1"></a><span class="co">#&gt; 4    亦 2         1 FALSE       NA</span></span>
+<span id="cb4-11"><a href="#cb4-11" tabindex="-1"></a><span class="co">#&gt; 5    乎 2         1 FALSE       NA</span></span>
+<span id="cb4-12"><a href="#cb4-12" tabindex="-1"></a><span class="co">#&gt; 6    学 1         1  TRUE       NA</span></span>
+<span id="cb4-13"><a href="#cb4-13" tabindex="-1"></a><span class="co">#&gt; 7    时 1         1 FALSE       NA</span></span>
+<span id="cb4-14"><a href="#cb4-14" tabindex="-1"></a><span class="co">#&gt; 8    习 1         1 FALSE       NA</span></span>
+<span id="cb4-15"><a href="#cb4-15" tabindex="-1"></a><span class="co">#&gt; 9    说 1         1 FALSE       NA</span></span>
+<span id="cb4-16"><a href="#cb4-16" tabindex="-1"></a><span class="co">#&gt; 10   學 1        NA FALSE        1</span></span>
+<span id="cb4-17"><a href="#cb4-17" tabindex="-1"></a><span class="co">#&gt; 11   時 1        NA  TRUE        1</span></span>
+<span id="cb4-18"><a href="#cb4-18" tabindex="-1"></a><span class="co">#&gt; 12   習 1        NA  TRUE        1</span></span>
+<span id="cb4-19"><a href="#cb4-19" tabindex="-1"></a><span class="co">#&gt; 13   說 1        NA FALSE        1</span></span></code></pre></div>
+<p><code>tgh_level</code> is the level of the 2013 Table of General
+Standard Chinese Characters, where level 1 is the 3,500 most common;
+<code>joyo</code> is the Japanese list for general use;
+<code>hk_grade</code> the Hong Kong school grade by which a pupil should
+know the character. Together they give a quick measure of how demanding
+a text’s vocabulary of characters is, in each region’s terms.</p>
+</div>
+<div id="simplified-or-traditional" class="section level2">
+<h2>Simplified or traditional?</h2>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a><span class="fu">cjk_han_script</span>(<span class="fu">c</span>(<span class="st">&quot;我们学习&quot;</span>, <span class="st">&quot;我們學習&quot;</span>, <span class="st">&quot;中文&quot;</span>, <span class="st">&quot;我們学习&quot;</span>))</span>
+<span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a><span class="co">#&gt; [1] &quot;simplified&quot;  &quot;traditional&quot; &quot;both&quot;        &quot;mixed&quot;</span></span></code></pre></div>
+<p>A string is <code>&quot;simplified&quot;</code> if it holds a character used
+only in simplified text and none used only in traditional, and the
+reverse; <code>&quot;both&quot;</code> if every character is shared, and
+<code>&quot;mixed&quot;</code> if it holds characters specific to each. Which
+characters are specific to a standard comes from Unihan’s variant
+fields, by the four cases UAX #38 sets out. It is a test by character,
+so it says nothing about vocabulary, and it judges Japanese by two
+standards that do not describe it.</p>
+</div>
+<div id="numerals" class="section level2">
+<h2>Numerals</h2>
+<p>All three languages count in myriads: 10,000 is a unit of its own,
+and so are 10^8, 10^12 and 10^16. <code>cjk_numerals()</code> spells
+numbers out and <code>cjk_parse_numerals()</code> reads them back.</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">15</span>, <span class="dv">1015</span>, <span class="dv">100010000</span>)</span>
+<span id="cb6-2"><a href="#cb6-2" tabindex="-1"></a><span class="fu">data.frame</span>(</span>
+<span id="cb6-3"><a href="#cb6-3" tabindex="-1"></a>  n,</span>
+<span id="cb6-4"><a href="#cb6-4" tabindex="-1"></a>  <span class="at">zh =</span> <span class="fu">cjk_numerals</span>(n),</span>
+<span id="cb6-5"><a href="#cb6-5" tabindex="-1"></a>  <span class="at">ja =</span> <span class="fu">cjk_numerals</span>(n, <span class="st">&quot;ja&quot;</span>),</span>
+<span id="cb6-6"><a href="#cb6-6" tabindex="-1"></a>  <span class="at">ko =</span> <span class="fu">cjk_numerals</span>(n, <span class="st">&quot;ko&quot;</span>)</span>
+<span id="cb6-7"><a href="#cb6-7" tabindex="-1"></a>)</span>
+<span id="cb6-8"><a href="#cb6-8" tabindex="-1"></a><span class="co">#&gt;           n           zh       ja      ko</span></span>
+<span id="cb6-9"><a href="#cb6-9" tabindex="-1"></a><span class="co">#&gt; 1        15         十五     十五    십오</span></span>
+<span id="cb6-10"><a href="#cb6-10" tabindex="-1"></a><span class="co">#&gt; 2      1015 一千零一十五   千十五  천십오</span></span>
+<span id="cb6-11"><a href="#cb6-11" tabindex="-1"></a><span class="co">#&gt; 3 100010000   一亿零一万 一億一万 일억 만</span></span>
+<span id="cb6-12"><a href="#cb6-12" tabindex="-1"></a><span class="fu">cjk_numerals</span>(<span class="dv">107000</span>, <span class="at">style =</span> <span class="st">&quot;financial&quot;</span>)</span>
+<span id="cb6-13"><a href="#cb6-13" tabindex="-1"></a><span class="co">#&gt; [1] &quot;壹拾万柒仟&quot;</span></span>
+<span id="cb6-14"><a href="#cb6-14" tabindex="-1"></a><span class="fu">cjk_numerals</span>(<span class="dv">2026</span>, <span class="at">style =</span> <span class="st">&quot;digits&quot;</span>)</span>
+<span id="cb6-15"><a href="#cb6-15" tabindex="-1"></a><span class="co">#&gt; [1] &quot;二〇二六&quot;</span></span></code></pre></div>
+<p>The Japanese and Korean spellings are CLDR’s <span class="citation">(Unicode Consortium 2026a)</span>, and agree with ICU’s
+own number formatter on every number tested, apart from native Korean
+eleven to nineteen, which Korean orthography writes as one word. Chinese
+follows the rules taught in Chinese schools, which read a gap of zeros
+as one <code>零</code> even across an empty myriad: 100,010,000 is
+<code>一亿零一万</code>, where CLDR drops the zero. The financial forms
+write the head of the number in full, <code>壹拾万</code> for 100,000,
+as the People’s Bank of China’s examples do.</p>
+<p>Reading accepts what people write, Arabic digits mixed in
+included:</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" tabindex="-1"></a><span class="fu">cjk_parse_numerals</span>(<span class="fu">c</span>(<span class="st">&quot;三千五百&quot;</span>, <span class="st">&quot;壹佰&quot;</span>, <span class="st">&quot;二〇二六&quot;</span>, <span class="st">&quot;1.5万&quot;</span>, <span class="st">&quot;３億&quot;</span>, <span class="st">&quot;만 이천&quot;</span>,</span>
+<span id="cb7-2"><a href="#cb7-2" tabindex="-1"></a>                     <span class="st">&quot;스물다섯&quot;</span>))</span>
+<span id="cb7-3"><a href="#cb7-3" tabindex="-1"></a><span class="co">#&gt; [1]      3500       100      2026     15000 300000000     12000        25</span></span></code></pre></div>
+<p>Each element has to be a numeral and nothing else, because the same
+characters are also words: <code>一緒</code> (“together”) starts with
+“one”. What does not parse is <code>NA</code>, with a warning.</p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" tabindex="-1"></a><span class="fu">cjk_parse_numerals</span>(<span class="st">&quot;一緒&quot;</span>)</span>
+<span id="cb8-2"><a href="#cb8-2" tabindex="-1"></a><span class="co">#&gt; Warning: 1 element(s) could not be read as numerals, the first being element 1,</span></span>
+<span id="cb8-3"><a href="#cb8-3" tabindex="-1"></a><span class="co">#&gt; &quot;一緒&quot;; they are NA.</span></span>
+<span id="cb8-4"><a href="#cb8-4" tabindex="-1"></a><span class="co">#&gt; [1] NA</span></span></code></pre></div>
+</div>
+<div id="korean-particles-and-initials" class="section level2">
+<h2>Korean: particles and initials</h2>
+<p>A Korean particle has one form after a consonant and another after a
+vowel, so a template that pastes a word and a particle together is wrong
+half the time. <code>cjk_josa()</code> picks the form:</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" tabindex="-1"></a>w <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;사과&quot;</span>, <span class="st">&quot;책&quot;</span>, <span class="st">&quot;서울&quot;</span>, <span class="st">&quot;3&quot;</span>, <span class="st">&quot;Excel&quot;</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" tabindex="-1"></a><span class="fu">cjk_josa</span>(w, <span class="st">&quot;을/를&quot;</span>)</span>
+<span id="cb9-3"><a href="#cb9-3" tabindex="-1"></a><span class="co">#&gt; [1] &quot;사과를&quot;      &quot;책을&quot;        &quot;서울을&quot;      &quot;3을&quot;         &quot;Excel을(를)&quot;</span></span>
+<span id="cb9-4"><a href="#cb9-4" tabindex="-1"></a><span class="fu">cjk_josa</span>(w, <span class="st">&quot;으로&quot;</span>)</span>
+<span id="cb9-5"><a href="#cb9-5" tabindex="-1"></a><span class="co">#&gt; [1] &quot;사과로&quot;      &quot;책으로&quot;      &quot;서울로&quot;      &quot;3으로&quot;       &quot;Excel(으)로&quot;</span></span></code></pre></div>
+<p>Digits are read as they are said (<code>3</code> is <em>sam</em>,
+which ends in a consonant), Hanja by their Korean reading, and a final
+<em>l</em> counts as a vowel for <em>(eu)ro</em>. A Latin word’s
+pronunciation cannot be read off its spelling, so there both forms are
+written, the way Korean software does.</p>
+<p><code>cjk_choseong()</code> reduces each syllable to its initial
+consonant, the key Korean search boxes match on:</p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" tabindex="-1"></a>menu <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;라면&quot;</span>, <span class="st">&quot;냉면&quot;</span>, <span class="st">&quot;만두&quot;</span>, <span class="st">&quot;라볶이&quot;</span>)</span>
+<span id="cb10-2"><a href="#cb10-2" tabindex="-1"></a>menu[<span class="fu">cjk_choseong</span>(menu) <span class="sc">==</span> <span class="st">&quot;ㄹㅁ&quot;</span>]</span>
+<span id="cb10-3"><a href="#cb10-3" tabindex="-1"></a><span class="co">#&gt; [1] &quot;라면&quot;</span></span></code></pre></div>
+</div>
+<div id="iteration-marks" class="section level2">
+<h2>Iteration marks</h2>
+<p>Japanese writes a repeated character with a mark.
+<code>cjk_expand_iteration()</code> writes it out, so that both
+spellings of a word match:</p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" tabindex="-1"></a><span class="fu">cjk_expand_iteration</span>(<span class="fu">c</span>(<span class="st">&quot;人々&quot;</span>, <span class="st">&quot;時々&quot;</span>, <span class="st">&quot;いすゞ&quot;</span>, <span class="st">&quot;部分々々&quot;</span>))</span>
+<span id="cb11-2"><a href="#cb11-2" tabindex="-1"></a><span class="co">#&gt; [1] &quot;人人&quot;     &quot;時時&quot;     &quot;いすず&quot;   &quot;部分部分&quot;</span></span></code></pre></div>
+</div>
+<div id="references" class="section level2 unnumbered">
+<h2 class="unnumbered">References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0">
+<div id="ref-cldr_rbnf" class="csl-entry">
+Unicode Consortium. 2026a. <em><span class="nocase">Unicode CLDR:
+Rule-Based Number Format data</span></em>. <a href="https://github.com/unicode-org/cldr/tree/main/common/rbnf">https://github.com/unicode-org/cldr/tree/main/common/rbnf</a>.
+</div>
+<div id="ref-uax38" class="csl-entry">
+———. 2026b. <span>“<span>Unicode Standard Annex #38: Unicode Han
+Database (Unihan)</span>.”</span> Unicode Consortium. <a href="https://www.unicode.org/reports/tr38/">https://www.unicode.org/reports/tr38/</a>.
+</div>
+</div>
+</div>
+
+
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
